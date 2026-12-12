@@ -10,7 +10,7 @@
 
 ### 👩‍💻 Get to Know Me!
 * Currently working on agritech innovations, my portfolio, and tech-enabled community and youth development.
-* Third-year Computer Science student at the University of Science and Technology of Southern Philippines (USTP-CDO).
+* Fourth-year Computer Science student at the University of Science and Technology of Southern Philippines (USTP-CDO).
 * Researcher, student leader, and advocate innovating at the intersection of agriculture, technology, and youth development.
 * Multidisciplinary creative specializing in UI/UX, graphic design, and photography, while exploring the world of video editing.
 
@@ -18,7 +18,7 @@
     <td align="center" valign="top" width="40%">
       <img src="https://github.com/user-attachments/assets/171dc2c1-f6fe-4634-9f4e-1b6fb619fda8" width="300" />
       <br>
-      <p align="center"><i>A stressed-out junior komsay surviving on deadlines, bugs, research, and designing.</i></p>
+      <p align="center"><i>A stressed-out senior komsay surviving on deadlines, bugs, research, and designing.</i></p>
     </td>
   </tr>
 </table>
